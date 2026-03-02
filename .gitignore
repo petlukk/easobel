@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+src/easobel/lib/*.so
+src/easobel/lib/*.dll
+*.o
+kernels/*.ea.json
