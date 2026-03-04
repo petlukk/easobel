@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "easobel"
-version = "0.1.0"
+version = "0.2.0"
 description = "SIMD-accelerated Sobel edge detection. 5-12x faster than OpenCV single-threaded."
 readme = "README.md"
 license = "Apache-2.0"
